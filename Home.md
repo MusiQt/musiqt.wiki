@@ -22,3 +22,8 @@ Config Dialog
 
 [[images/config_dialog.jpg]]
 
+Log view
+
+[[images/log_view.jpg]]
+
+
